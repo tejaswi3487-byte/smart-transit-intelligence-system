@@ -4,8 +4,28 @@ import Card from '../components/Card';
 import PageHeader from '../components/PageHeader';
 import { useAuth } from '../context/AuthContext';
 
-function SignupForm({ role, cardTitle, submitLabel, loginText, loginLink, loginLabel, onSuccess }) {
+const FORM_COPY = {
+  admin: {
+    cardTitle: 'Create admin account',
+    submitLabel: 'Create admin account',
+    loginText: 'Already have an admin account?',
+    loginLink: '/admin/login',
+    loginLabel: 'Admin login',
+    successPath: '/admin',
+  },
+  passenger: {
+    cardTitle: 'Create passenger account',
+    submitLabel: 'Create passenger account',
+    loginText: 'Already have an account?',
+    loginLink: '/portal/login',
+    loginLabel: 'Passenger login',
+    successPath: '/portal',
+  },
+};
+
+function SignupForm({ role, onSuccess }) {
   const { signup } = useAuth();
+  const copy = FORM_COPY[role] || FORM_COPY.passenger;
   const [fullName, setFullName] = useState('');
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
@@ -18,7 +38,7 @@ function SignupForm({ role, cardTitle, submitLabel, loginText, loginLink, loginL
     setLoading(true);
     try {
       await signup({ fullName, email, password, role });
-      onSuccess(role === 'admin' ? '/admin' : '/portal');
+      onSuccess(copy.successPath);
     } catch (requestError) {
       setError(requestError.message || 'Signup failed.');
     } finally {
@@ -27,7 +47,7 @@ function SignupForm({ role, cardTitle, submitLabel, loginText, loginLink, loginL
   }
 
   return (
-    <Card title={cardTitle}>
+    <Card title={copy.cardTitle}>
       <form className="space-y-4" onSubmit={handleSubmit}>
         <div>
           <label className="block text-sm font-semibold text-slate-700">Full name</label>
@@ -43,11 +63,11 @@ function SignupForm({ role, cardTitle, submitLabel, loginText, loginLink, loginL
         </div>
         {error && <p className="text-sm text-rose-600">{error}</p>}
         <button type="submit" className="btn-primary w-full" disabled={loading}>
-          {loading ? 'Creating account...' : submitLabel}
+          {loading ? 'Creating account...' : copy.submitLabel}
         </button>
       </form>
       <p className="mt-4 text-sm text-slate-500">
-        {loginText} <Link to={loginLink} className="font-semibold text-brand-600">{loginLabel}</Link>
+        {copy.loginText} <Link to={copy.loginLink} className="font-semibold text-brand-600">{copy.loginLabel}</Link>
       </p>
     </Card>
   );
@@ -63,24 +83,8 @@ export default function Signup({ role = 'passenger' }) {
         <div className="mx-auto w-full max-w-5xl">
           <PageHeader title="Sign up" description="Create an admin account or a passenger account." />
           <div className="grid gap-6 md:grid-cols-2">
-            <SignupForm
-              role="admin"
-              cardTitle="Create admin account"
-              submitLabel="Create admin account"
-              loginText="Already have an admin account?"
-              loginLink="/admin/login"
-              loginLabel="Admin login"
-              onSuccess={navigate}
-            />
-            <SignupForm
-              role="passenger"
-              cardTitle="Create passenger account"
-              submitLabel="Create passenger account"
-              loginText="Already have an account?"
-              loginLink="/portal/login"
-              loginLabel="Passenger login"
-              onSuccess={navigate}
-            />
+            <SignupForm role="admin" onSuccess={navigate} />
+            <SignupForm role="passenger" onSuccess={navigate} />
           </div>
         </div>
       </div>
@@ -91,15 +95,7 @@ export default function Signup({ role = 'passenger' }) {
     <div className="flex min-h-screen items-center justify-center bg-gradient-to-br from-slate-50 via-blue-50 to-teal-50 px-4">
       <div className="w-full max-w-md">
         <PageHeader title="Passenger sign up" description="Create a passenger account for the Passenger Portal." />
-        <SignupForm
-          role="passenger"
-          cardTitle="Create passenger account"
-          submitLabel="Create passenger account"
-          loginText="Already have an account?"
-          loginLink="/portal/login"
-          loginLabel="Passenger login"
-          onSuccess={navigate}
-        />
+        <SignupForm role="passenger" onSuccess={navigate} />
       </div>
     </div>
   );
