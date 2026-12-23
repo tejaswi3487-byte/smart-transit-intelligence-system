@@ -1,0 +1,163 @@
+complaint_text,category,simulated
+The bus arrived 20 minutes late this morning.,Bus delay,true
+Bus was delayed due to traffic and I missed my meeting.,Bus delay,true
+The 8:30 service left 15 minutes late.,Bus delay,true
+Bus delayed at every stop today.,Bus delay,true
+Late bus again today.,Bus delay,true
+The bus came after a long wait.,Bus delay,true
+Service was not on time.,Bus delay,true
+Bus running late in evening peak.,Bus delay,true
+I waited 30 minutes for the bus.,Bus delay,true
+Delay caused me to be late for work.,Bus delay,true
+Bus arrived late at the terminal.,Bus delay,true
+The morning bus was 25 minutes late.,Bus delay,true
+Bus delayed because of congestion.,Bus delay,true
+The service left late from the depot.,Bus delay,true
+Bus was not on schedule.,Bus delay,true
+Too many passengers and no space to stand.,Overcrowding,true
+Bus is overcrowded every morning.,Overcrowding,true
+No seat available and people are packed in.,Overcrowding,true
+Overcrowded bus and uncomfortable ride.,Overcrowding,true
+Too crowded to board the bus.,Overcrowding,true
+Passengers standing in the aisle.,Overcrowding,true
+Bus full and I could not get on.,Overcrowding,true
+Overcrowding during peak hours.,Overcrowding,true
+No room for bags on the bus.,Overcrowding,true
+Packed bus with no seats.,Overcrowding,true
+The bus is too full to enter.,Overcrowding,true
+Crowded conditions on the route.,Overcrowding,true
+Bus overcrowded at rush hour.,Overcrowding,true
+No space for passengers to stand.,Overcrowding,true
+Too many people in one bus.,Overcrowding,true
+No bus came for 40 minutes.,Bus availability,true
+Bus did not arrive at scheduled time.,Bus availability,true
+Missed two buses because none showed up.,Bus availability,true
+Bus service was cancelled.,Bus availability,true
+No bus on this route today.,Bus availability,true
+Bus frequency is too low.,Bus availability,true
+Waited an hour and no bus came.,Bus availability,true
+Bus not available in the evening.,Bus availability,true
+Scheduled bus skipped the stop.,Bus availability,true
+No bus at the stop.,Bus availability,true
+Bus did not come as planned.,Bus availability,true
+The expected bus never arrived.,Bus availability,true
+No service on this route.,Bus availability,true
+Bus missing from schedule.,Bus availability,true
+I could not find an available bus.,Bus availability,true
+Bus took a different route today.,Route-related issue,true
+Wrong route displayed on the bus.,Route-related issue,true
+Route deviation near the college.,Route-related issue,true
+Bus skipped my stop.,Route-related issue,true
+Route change was not announced.,Route-related issue,true
+Bus went through the wrong area.,Route-related issue,true
+Stop not served by this route.,Route-related issue,true
+Route map is confusing.,Route-related issue,true
+Bus terminated early.,Route-related issue,true
+Unexpected route diversion.,Route-related issue,true
+Bus did not follow the published route.,Route-related issue,true
+Route information is wrong.,Route-related issue,true
+Bus missed the scheduled stop.,Route-related issue,true
+Route changed without notice.,Route-related issue,true
+Bus went to the wrong destination.,Route-related issue,true
+Driver was rude to passengers.,Staff-related issue,true
+Conductor did not give change.,Staff-related issue,true
+Driver drove rashly.,Staff-related issue,true
+Staff was not helpful.,Staff-related issue,true
+Driver used phone while driving.,Staff-related issue,true
+Conductor refused to stop.,Staff-related issue,true
+Driver behaved badly.,Staff-related issue,true
+Staff spoke rudely.,Staff-related issue,true
+Driver ignored passenger request.,Staff-related issue,true
+Conductor was impolite.,Staff-related issue,true
+Driver did not follow rules.,Staff-related issue,true
+Staff response was poor.,Staff-related issue,true
+Driver shouted at passengers.,Staff-related issue,true
+Conductor refused to help.,Staff-related issue,true
+Driver was careless.,Staff-related issue,true
+Air conditioning is not working.,Other,true
+Bus was dirty.,Other,true
+Seat is broken.,Other,true
+No Wi-Fi on the bus.,Other,true
+Bus smells bad.,Other,true
+Ticket machine is not working.,Other,true
+Cleanliness issue on the bus.,Other,true
+Bus is too noisy.,Other,true
+Door is not closing properly.,Other,true
+General feedback about service.,Other,true
+Bus seat cover is torn.,Other,true
+Light is not working in bus.,Other,true
+Bus window is cracked.,Other,true
+No charging point available.,Other,true
+Bus interior is damaged.,Other,true
+Bus arrived 10 minutes late again,Bus delay,true
+Morning service delayed by traffic,Bus delay,true
+Bus late at every major stop,Bus delay,true
+Delayed bus ruined my schedule,Bus delay,true
+Bus not on time this evening,Bus delay,true
+Service delayed during rush hour,Bus delay,true
+Bus arrived late at destination,Bus delay,true
+Late arrival of the bus,Bus delay,true
+Bus delay on this route,Bus delay,true
+Bus is running late today,Bus delay,true
+Bus delayed because of road work,Bus delay,true
+Bus not punctual,Bus delay,true
+Bus too crowded to sit,Overcrowding,true
+Standing room only on bus,Overcrowding,true
+Overcrowded service in morning peak,Overcrowding,true
+Bus packed with commuters,Overcrowding,true
+No seats available on bus,Overcrowding,true
+Bus overcrowded at station,Overcrowding,true
+Too many passengers on board,Overcrowding,true
+Bus full during peak,Overcrowding,true
+Overcrowding made trip uncomfortable,Overcrowding,true
+Bus crowded beyond capacity,Overcrowding,true
+Bus capacity exceeded,Overcrowding,true
+Passengers squeezed in bus,Overcrowding,true
+No bus arrived for my trip,Bus availability,true
+Bus never showed up,Bus availability,true
+Bus service cancelled today,Bus availability,true
+No bus on schedule,Bus availability,true
+Bus missing from route,Bus availability,true
+No available bus at stop,Bus availability,true
+Bus did not come,Bus availability,true
+Scheduled bus not running,Bus availability,true
+Bus unavailable this evening,Bus availability,true
+No bus service at night,Bus availability,true
+Bus not operating today,Bus availability,true
+No bus came after waiting,Bus availability,true
+Bus took wrong turn,Route-related issue,true
+Route changed without warning,Route-related issue,true
+Bus skipped scheduled stop,Route-related issue,true
+Wrong destination shown,Route-related issue,true
+Bus diverted from route,Route-related issue,true
+Route information incorrect,Route-related issue,true
+Bus did not follow route,Route-related issue,true
+Stop not on route,Route-related issue,true
+Bus terminated before end,Route-related issue,true
+Route deviation reported,Route-related issue,true
+Bus went wrong way,Route-related issue,true
+Unexpected route change,Route-related issue,true
+Driver rude to passenger,Staff-related issue,true
+Conductor impolite,Staff-related issue,true
+Driver drove carelessly,Staff-related issue,true
+Staff not courteous,Staff-related issue,true
+Driver ignored stop request,Staff-related issue,true
+Conductor refused ticket,Staff-related issue,true
+Driver used mobile phone,Staff-related issue,true
+Staff behaved badly,Staff-related issue,true
+Driver shouted at commuter,Staff-related issue,true
+Conductor not helpful,Staff-related issue,true
+Driver not following rules,Staff-related issue,true
+Staff response poor,Staff-related issue,true
+Bus air conditioning broken,Other,true
+Bus dirty inside,Other,true
+Broken seat on bus,Other,true
+Ticket machine faulty,Other,true
+Bus smells unpleasant,Other,true
+Cleanliness problem on bus,Other,true
+Bus noise too loud,Other,true
+Bus door issue,Other,true
+Bus light not working,Other,true
+Bus window damaged,Other,true
+No charging point,Other,true
+Bus interior damaged,Other,true
