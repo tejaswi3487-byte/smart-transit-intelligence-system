@@ -1,0 +1,11 @@
+-- ============================================================================
+-- Smart Transit Intelligence System
+-- This planning file was superseded in Part 1.
+--
+-- The implemented SQLite schema is now in schema.sql. It contains these tables:
+--   routes, bus_stops, route_stops, route_connections, buses,
+--   demand_history, allocations, complaints, disruptions, scenarios
+--
+-- Seed data is inserted by seed.py (via database.py:init_db).
+-- Kept only as a pointer; the app does not run this file.
+-- ============================================================================
